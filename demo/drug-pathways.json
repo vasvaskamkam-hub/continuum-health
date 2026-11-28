@@ -1,0 +1,224 @@
+{
+  "notice": "Synthetic patient records or qualitative teaching references. Not for clinical use.",
+  "data": {
+    "atorvastatin": {
+      "name": "Atorvastatin",
+      "class": "HMG-CoA reductase inhibitor",
+      "route": "Oral",
+      "target": "HMG-CoA reductase",
+      "targetOrgan": "Liver",
+      "metabolism": "CYP3A4",
+      "clearance": "Predominantly biliary",
+      "molecules": [
+        "OATP1B1 / OATP1B3",
+        "CYP3A4",
+        "HMG-CoA reductase"
+      ],
+      "source": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=c9f55cb6-a41b-dd27-e053-2a95a90aaeb7",
+      "section": "12.1–12.3; 7.1",
+      "sourceId": "c9f55cb6-a41b-dd27-e053-2a95a90aaeb7",
+      "cellTitle": "Hepatic enzyme inhibition",
+      "cellCaption": "Conceptual enzyme–ligand scene. No experimental atomic coordinates.",
+      "summary": "Hepatic uptake, CYP3A4 metabolism and HMG-CoA reductase inhibition.",
+      "genetic": "Transporter and enzyme context is shown; no patient genotype has been interpreted.",
+      "stages": [
+        {
+          "name": "Absorption",
+          "organ": "Intestine",
+          "title": "Oral uptake",
+          "text": "Orally administered atorvastatin is absorbed from the gastrointestinal tract; presystemic clearance limits systemic availability.",
+          "tags": [
+            "GI uptake",
+            "First-pass context"
+          ]
+        },
+        {
+          "name": "Distribution",
+          "organ": "Heart",
+          "title": "Systemic exposure",
+          "text": "Circulation connects the absorbed compound with hepatic tissue. Transporters OATP1B1 and OATP1B3 contribute to hepatic uptake.",
+          "tags": [
+            "Circulation",
+            "Hepatic uptake"
+          ]
+        },
+        {
+          "name": "Metabolism",
+          "organ": "Liver",
+          "title": "Hepatic processing",
+          "text": "CYP3A4 contributes to metabolism. Some atorvastatin metabolites retain pharmacological activity.",
+          "tags": [
+            "CYP3A4",
+            "Active metabolites"
+          ]
+        },
+        {
+          "name": "Target action",
+          "organ": "Liver",
+          "title": "Enzyme inhibition",
+          "text": "Atorvastatin competitively inhibits HMG-CoA reductase, reducing the conversion of HMG-CoA to mevalonate.",
+          "tags": [
+            "HMG-CoA reductase",
+            "Competitive inhibition"
+          ]
+        },
+        {
+          "name": "Elimination",
+          "organ": "Liver",
+          "title": "Biliary elimination",
+          "text": "Atorvastatin and its metabolites are eliminated mainly in bile; urinary recovery is less than 2% of an oral dose.",
+          "tags": [
+            "Bile",
+            "Minor urinary recovery"
+          ]
+        }
+      ]
+    },
+    "clopidogrel": {
+      "name": "Clopidogrel",
+      "class": "P2Y12 platelet inhibitor · prodrug",
+      "route": "Oral",
+      "target": "Platelet P2Y12 receptor",
+      "targetOrgan": "Heart",
+      "metabolism": "CYP2C19 bioactivation",
+      "clearance": "Urinary & faecal recovery",
+      "molecules": [
+        "CYP2C19",
+        "Active thiol metabolite",
+        "P2Y12 receptor"
+      ],
+      "source": "https://www.dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=db1161c9-6efd-4361-a766-6a37c241ccee",
+      "section": "12.1–12.3; 12.5",
+      "sourceId": "db1161c9-6efd-4361-a766-6a37c241ccee",
+      "cellTitle": "Platelet receptor engagement",
+      "cellCaption": "Conceptual platelet membrane and receptor; not an atomic structure.",
+      "summary": "Hepatic prodrug activation followed by circulating platelet receptor engagement.",
+      "genetic": "CYP2C19 variation can affect active-metabolite formation. No individual phenotype or treatment advice is inferred.",
+      "stages": [
+        {
+          "name": "Absorption",
+          "organ": "Intestine",
+          "title": "Prodrug absorption",
+          "text": "Clopidogrel is taken orally and absorbed before metabolic processing.",
+          "tags": [
+            "Oral prodrug",
+            "GI uptake"
+          ]
+        },
+        {
+          "name": "Distribution",
+          "organ": "Heart",
+          "title": "Transport in circulation",
+          "text": "Circulation carries clopidogrel and its metabolites. Platelets circulate throughout the vasculature; the heart is not the molecular target.",
+          "tags": [
+            "Circulating compound",
+            "Platelet context"
+          ]
+        },
+        {
+          "name": "Bioactivation",
+          "organ": "Liver",
+          "title": "Parallel metabolic pathways",
+          "text": "Most metabolism forms an inactive derivative through esterases. CYP enzymes, principally CYP2C19, form the active thiol metabolite.",
+          "tags": [
+            "CYP2C19",
+            "Inactive branch also present"
+          ]
+        },
+        {
+          "name": "Target action",
+          "organ": "Heart",
+          "title": "Platelet P2Y12 inhibition",
+          "text": "The active metabolite irreversibly binds platelet P2Y12 receptors, reducing ADP-mediated platelet activation and aggregation.",
+          "tags": [
+            "Active metabolite",
+            "Platelet P2Y12"
+          ]
+        },
+        {
+          "name": "Elimination",
+          "organ": "Kidneys",
+          "title": "Recovery through two routes",
+          "text": "Drug-related radiolabel is recovered in urine and faeces. The two animated routes do not represent measured fractions.",
+          "tags": [
+            "Urine",
+            "Faeces"
+          ]
+        }
+      ]
+    },
+    "metformin": {
+      "name": "Metformin",
+      "class": "Biguanide",
+      "route": "Oral",
+      "target": "Metabolic processes · multiple sites",
+      "targetOrgan": "Liver",
+      "metabolism": "No hepatic metabolism",
+      "clearance": "Unchanged renal excretion",
+      "molecules": [
+        "Hepatic glucose production",
+        "Insulin sensitivity",
+        "Renal tubular secretion"
+      ],
+      "source": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=104b5f5b-cc83-450d-82ec-1fd20c4f7119",
+      "section": "12.1–12.3",
+      "sourceId": "104b5f5b-cc83-450d-82ec-1fd20c4f7119",
+      "cellTitle": "Hepatic metabolic context",
+      "cellCaption": "Conceptual cellular context; no single receptor or binding event is asserted.",
+      "summary": "Metabolic effects with unchanged drug cleared through the kidneys.",
+      "genetic": "No pharmacogenetic interpretation is included in this pathway.",
+      "stages": [
+        {
+          "name": "Absorption",
+          "organ": "Intestine",
+          "title": "Gastrointestinal uptake",
+          "text": "Orally administered metformin enters the body through gastrointestinal absorption.",
+          "tags": [
+            "Oral route",
+            "GI uptake"
+          ]
+        },
+        {
+          "name": "Distribution",
+          "organ": "Heart",
+          "title": "Systemic distribution",
+          "text": "Circulation distributes absorbed metformin. This view does not quantify tissue concentrations.",
+          "tags": [
+            "Systemic exposure",
+            "Qualitative illustration"
+          ]
+        },
+        {
+          "name": "Unchanged drug",
+          "organ": "Liver",
+          "title": "No metabolic conversion",
+          "text": "Metformin does not undergo hepatic metabolism. No metabolite particles are generated in this preset.",
+          "tags": [
+            "No hepatic metabolism",
+            "Parent compound"
+          ]
+        },
+        {
+          "name": "Metabolic effects",
+          "organ": "Liver",
+          "title": "Multiple physiological effects",
+          "text": "Metformin reduces hepatic glucose production and improves insulin sensitivity. This scene does not assign a single molecular receptor.",
+          "tags": [
+            "Glucose production",
+            "Insulin sensitivity"
+          ]
+        },
+        {
+          "name": "Elimination",
+          "organ": "Kidneys",
+          "title": "Renal clearance",
+          "text": "Metformin is excreted unchanged in urine; renal tubular secretion is an important elimination process.",
+          "tags": [
+            "Unchanged drug",
+            "Renal secretion"
+          ]
+        }
+      ]
+    }
+  }
+}

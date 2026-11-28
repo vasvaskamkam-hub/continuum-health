@@ -1,0 +1,15 @@
+{
+  "name": "continuum-health",
+  "version": "2.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Continuum clinical research prototype with interactive 3D drug pathways",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "dev": "python3 -m http.server 4173 --directory dist",
+    "build": "python3 build_standalone.py",
+    "demo": "node scripts/export_demo.mjs",
+    "test": "node smoke.mjs && node pathway-checks.mjs",
+    "check": "node --check dist/app.js && node --check dist/body.js && node --check dist/scene.js && node --check dist/pathways.js && npm test"
+  }
+}

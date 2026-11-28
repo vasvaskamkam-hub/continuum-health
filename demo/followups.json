@@ -1,0 +1,41 @@
+{
+  "notice": "Synthetic patient records or qualitative teaching references. Not for clinical use.",
+  "data": [
+    {
+      "id": 1,
+      "patient": "CT-2048",
+      "title": "Week 8 physiological check-in",
+      "date": "2026-11-28",
+      "source": "Provider",
+      "country": "Thailand",
+      "status": "Due today"
+    },
+    {
+      "id": 2,
+      "patient": "CT-2049",
+      "title": "Post-return remote consultation",
+      "date": "2026-11-30",
+      "source": "Patient",
+      "country": "United Kingdom",
+      "status": "Upcoming"
+    },
+    {
+      "id": 3,
+      "patient": "CT-2051",
+      "title": "Symptom & wellbeing questionnaire",
+      "date": "2026-12-02",
+      "source": "Patient",
+      "country": "Singapore",
+      "status": "Upcoming"
+    },
+    {
+      "id": 4,
+      "patient": "CT-2050",
+      "title": "Review response discrepancy",
+      "date": "2026-11-29",
+      "source": "Provider",
+      "country": "Thailand",
+      "status": "Review due"
+    }
+  ]
+}

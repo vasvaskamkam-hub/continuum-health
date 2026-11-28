@@ -1,0 +1,186 @@
+{
+  "notice": "Synthetic patient records or qualitative teaching references. Not for clinical use.",
+  "data": [
+    {
+      "id": "CT-2048",
+      "name": "Ananya S.",
+      "age": 54,
+      "sex": "Female",
+      "country": "Thailand",
+      "type": "Local",
+      "condition": "Cardiometabolic health",
+      "start": "2026-10-02",
+      "organ": "Heart",
+      "genetic": "Panel available",
+      "consent": true,
+      "bp": "128 / 82",
+      "pulse": 72,
+      "bmi": 24.8,
+      "history": "Hypertension; family history of cardiovascular disease. No known medicine allergies. All details are fictional.",
+      "genotype": "Synthetic pharmacogenomic panel · example variant record only",
+      "provider": "Dr. Pim N.",
+      "treatment": "Cardiometabolic programme",
+      "intensity": "Standard protocol",
+      "duration": "12 weeks",
+      "status": "Active",
+      "obs": [
+        {
+          "week": 0,
+          "score": 42
+        },
+        {
+          "week": 2,
+          "score": 46
+        },
+        {
+          "week": 4,
+          "score": 51
+        },
+        {
+          "week": 6,
+          "score": 55
+        },
+        {
+          "week": 8,
+          "score": 59
+        }
+      ]
+    },
+    {
+      "id": "CT-2049",
+      "name": "Daniel M.",
+      "age": 61,
+      "sex": "Male",
+      "country": "United Kingdom",
+      "type": "International",
+      "condition": "Mobility & recovery",
+      "start": "2026-10-10",
+      "organ": "Lungs",
+      "genetic": "Not available",
+      "consent": true,
+      "bp": "124 / 78",
+      "pulse": 68,
+      "bmi": 25.3,
+      "history": "Post-procedure mobility follow-up. Returned to the UK on 4 November. Synthetic demonstration record.",
+      "genotype": "Not available — do not infer genetic traits from nationality or ethnicity.",
+      "provider": "Dr. Pim N.",
+      "treatment": "Supervised mobility programme",
+      "intensity": "Low intensity",
+      "duration": "10 weeks",
+      "status": "Active",
+      "obs": [
+        {
+          "week": 0,
+          "score": 38
+        },
+        {
+          "week": 2,
+          "score": 42
+        },
+        {
+          "week": 4,
+          "score": 46
+        },
+        {
+          "week": 6,
+          "score": 50
+        }
+      ]
+    },
+    {
+      "id": "CT-2050",
+      "name": "Narin P.",
+      "age": 46,
+      "sex": "Male",
+      "country": "Thailand",
+      "type": "Local",
+      "condition": "Metabolic health",
+      "start": "2026-10-15",
+      "organ": "Liver",
+      "genetic": "Panel available",
+      "consent": true,
+      "bp": "132 / 84",
+      "pulse": 76,
+      "bmi": 27.1,
+      "history": "Metabolic health monitoring. Synthetic demonstration record.",
+      "genotype": "Synthetic variant record; no interpretable clinical genotype.",
+      "provider": "Dr. Arun K.",
+      "treatment": "Investigational therapy A",
+      "intensity": "Protocol-defined",
+      "duration": "8 weeks",
+      "status": "Review due",
+      "obs": [
+        {
+          "week": 0,
+          "score": 45
+        },
+        {
+          "week": 4,
+          "score": 49
+        }
+      ]
+    },
+    {
+      "id": "CT-2051",
+      "name": "Mei L.",
+      "age": 39,
+      "sex": "Female",
+      "country": "Singapore",
+      "type": "International",
+      "condition": "Neurological follow-up",
+      "start": "2026-10-20",
+      "organ": "Brain",
+      "genetic": "Not available",
+      "consent": true,
+      "bp": "118 / 76",
+      "pulse": 70,
+      "bmi": 22.4,
+      "history": "Remote follow-up with an overseas care team. Synthetic demonstration record.",
+      "genotype": "Not available.",
+      "provider": "Dr. Arun K.",
+      "treatment": "Wearable monitoring programme",
+      "intensity": "Continuous monitoring",
+      "duration": "12 weeks",
+      "status": "Active",
+      "obs": [
+        {
+          "week": 0,
+          "score": 50
+        },
+        {
+          "week": 4,
+          "score": 56
+        }
+      ]
+    },
+    {
+      "id": "CT-2052",
+      "name": "Oliver R.",
+      "age": 58,
+      "sex": "Male",
+      "country": "Australia",
+      "type": "International",
+      "condition": "Renal monitoring",
+      "start": "2026-11-02",
+      "organ": "Kidneys",
+      "genetic": "Not available",
+      "consent": false,
+      "bp": "130 / 80",
+      "pulse": 74,
+      "bmi": 26,
+      "history": "Awaiting renewed consent for modelling. Synthetic demonstration record.",
+      "genotype": "Not available.",
+      "provider": "Dr. Pim N.",
+      "treatment": "Renal monitoring programme",
+      "intensity": "Standard protocol",
+      "duration": "12 weeks",
+      "status": "Consent pending",
+      "obs": [
+        {
+          "week": 0,
+          "score": 43
+        }
+      ]
+    }
+  ]
+}
