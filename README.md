@@ -2,6 +2,10 @@
 
 Version 2.0 adds a clinical workstation design, a more detailed anatomical illustration and three distinct, source-linked drug pathways.
 
+**[Open the live demo](https://vasvaskamkam-hub.github.io/continuum-health/)**
+
+The public demo is served through GitHub Pages. It runs entirely in your browser and starts with fictional patient data.
+
 ## Quickstart for judges and contributors
 
 This public repository contains the complete prototype, source code, offline bundle, reproducible synthetic demo files and automated checks. Start with the interactive demo below; see [the hackathon guide](docs/HACKATHON.md) for the problem, demonstration walkthrough, architecture and implementation scope. Chuen (`chuenchuen058`) has been invited as a collaborator.
@@ -20,6 +24,7 @@ Open http://localhost:4173. Development requires Node.js 20+ and Python 3; there
 | Check syntax and workflows | `npm run check` |
 | Regenerate synthetic demo files | `npm run demo` |
 | Rebuild the offline HTML | `npm run build` |
+| Live browser demo | [GitHub Pages](https://vasvaskamkam-hub.github.io/continuum-health/) |
 | Demo patients, follow-ups and drug pathways | [`demo/`](demo/) |
 | Team workflow and source guidance | [CONTRIBUTING.md](CONTRIBUTING.md) |
 | Automated repository checks | [.github/workflows/checks.yml](.github/workflows/checks.yml) |
@@ -78,4 +83,4 @@ The separate Response lab retains its transparent toy formula: baseline + 24 × 
 
 Run `node smoke.mjs` and `node pathway-checks.mjs`. The checks exercise patient/treatment/outcome flows, consent gating, international follow-up, all three route definitions, finite 3D geometry, renderer resource teardown, scene controls, patient context and saved exploration restore. WebGL and DOM boundaries in these checks are mocked. They do not verify pixels, GPU shader compilation or browser rendering.
 
-Browser visual verification was unavailable in the build environment: local HTTP binding was denied and browser policy rejected local file URLs. Hosted Sites publication remains unverified; `.openai/hosting.json` retains the existing project identifier. This GitHub repository is the team source repository. The source files and offline HTML can be run independently of Sites.
+The live demo uses GitHub Pages with `main` and the repository root as its publishing source. `npm run build` regenerates both `Continuum.html` and the identical self-contained Pages entry point `index.html`; `.nojekyll` keeps the deployment static. This GitHub repository is the team source repository. `.openai/hosting.json` retains the separate optional Sites project identifier.

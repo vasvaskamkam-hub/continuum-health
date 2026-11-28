@@ -2,6 +2,8 @@
 
 **Submission repository:** https://github.com/vasvaskamkam-hub/continuum-health
 
+**Live demo:** https://vasvaskamkam-hub.github.io/continuum-health/
+
 ## The problem
 
 Treatment, physiology, genetic results and follow-up observations can live in separate records. International patients add another continuity challenge after returning home. Researchers also need a clear way to distinguish a proposed biological explanation from an actual observed response.
@@ -16,7 +18,7 @@ The submission is a synthetic research and teaching prototype. It is not a deplo
 
 ## Run the demo
 
-The fastest route is to download this repository, extract it and open **Continuum.html** in a modern browser. No installation is needed. Hardware-accelerated WebGL enables the 3D scene.
+The fastest route is to open the [live demo](https://vasvaskamkam-hub.github.io/continuum-health/) in a modern browser. Alternatively, download this repository, extract it and open **Continuum.html**. No installation is needed. Hardware-accelerated WebGL enables the 3D scene.
 
 For development, install Node.js 20+ and Python 3, then run:
 
